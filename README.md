@@ -1,7 +1,7 @@
 # Hi, I'm Lilian Locher 👋
 
 ## About me
-- 🎓 Second-year student in the “Programme Grande École” at Epitech Mulhouse
+- 🎓 Third-year student in the “Programme Grande École” at Epitech Mulhouse
 - 💫 Astronomy & Astrophysics enthusiast
 - 🎬 Movies & TV shows fan
 - 📸 Photography lover
