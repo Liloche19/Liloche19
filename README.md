@@ -16,7 +16,8 @@
 ---
 
 ## What I’m working on
-- [gameboy-emulator](https://github.com/Liloche19/gameboy-emulator) - A gameboy emulator made in C++
+My website — built with Astro and TailwindCSS [link](https://liloche.dev/)
+bf-denoiser —  An image denoiser made with Rust (CLI, GUI, Siril plugin, crate Rust, dynamic library C)
 ---
 
 ## Featured projects
@@ -27,6 +28,7 @@
 - [uniping](https://github.com/B0SEmc/uniping) — Rust utility to ping a target
 - [MyImageFormat](https://github.com/Liloche19/MyImageFormat) — Python library to transform / save / load / display images using custom methods
 - [ImageVisualizer](https://github.com/Liloche19/ImageVisualizer) — A C program that displays images directly in the terminal
+- [gameboy-emulator](https://github.com/Liloche19/gameboy-emulator) - A gameboy emulator made in C++
 
 ---
 
