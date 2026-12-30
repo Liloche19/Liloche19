@@ -16,7 +16,7 @@
 ---
 
 ## What I’m working on
-- My website — built with Astro and TailwindCSS [link](https://liloche.dev/)
+- My website — built with Astro and TailwindCSS: [liloche.dev](https://liloche.dev/)
 - bf-denoiser —  An image denoiser made with Rust (CLI, GUI, Siril plugin, crate Rust, dynamic library C)
 ---
 
